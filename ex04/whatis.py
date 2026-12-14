@@ -1,5 +1,6 @@
 import sys
 
+
 def main():
     try:
         assert len(sys.argv) <= 2, "more than one argument is provided"
